@@ -41,6 +41,16 @@ class BookSeeder extends Seeder
                 'author_id' => $authorsByName['Ursula K. Le Guin'],
                 'year'      => 1969,
             ],
+            [
+                'title'     => 'The Left Hand of Darkness 2',
+                'author_id' => $authorsByName['Ursula K. Le Guin'],
+                'year'      => 1969,
+            ],
+            [
+                'title'     => 'The Left Hand of Darkness 3',
+                'author_id' => $authorsByName['Ursula K. Le Guin'],
+                'year'      => 1969,
+            ],
         ];
 
         $this->db->table('books')->insertBatch($books);

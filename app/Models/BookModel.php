@@ -10,4 +10,11 @@ class BookModel extends Model
     protected $primaryKey    = 'id';
     protected $allowedFields = ['title', 'author_id', 'year'];
     protected $useTimestamps = true;
+    
+    public function withAuthorInfo()
+    {
+        return $this
+            ->select('books.*, authors.name as author_name')
+            ->join('authors', 'books.author_id = authors.id');
+    }
 }
